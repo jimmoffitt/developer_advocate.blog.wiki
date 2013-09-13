@@ -13,6 +13,6 @@ There are generally three methods for geo-referencing Twitter data:
 
 Having a tweet explicitly tied to a specific location or a Twitter Place is extremely useful for any geographic analysis. However, the percentage of tweets with an Activity Location is less than 2%.  Across the ten events we looked into, here is how the geo-referencing was attempted:
 
-User account profile: 82%
-Tweet text: 17%
-Tweet geo-tagging: 1% 
+* User account profile: 82%
+* Tweet text: 17%
+* Tweet geo-tagging: 1% 
