@@ -4,11 +4,11 @@ The “Tweeting in the Rain” blog series discussed looking for a Twitter “si
 
 There are generally three methods for geo-referencing Twitter data:
 
-Activity Location: tweets that are geo-tagged by the user.
+* Activity Location: tweets that are geo-tagged by the user.
  Specific location or a Twitter Place
-Profile Location: parsing the Twitter Account Profile location provided by the user.
+* Profile Location: parsing the Twitter Account Profile location provided by the user.
 “I live in Louisville, home of the Derby!”
-Mentioned Location: parsing the tweet message for geographic location.
+* Mentioned Location: parsing the tweet message for geographic location.
 “I’m in Louisville and it is raining cats and dogs”
 
 Having a tweet explicitly tied to a specific location or a Twitter Place is extremely useful for any geographic analysis. However, the percentage of tweets with an Activity Location is less than 2%.  Across the ten events we looked into, here is how the geo-referencing was attempted:
