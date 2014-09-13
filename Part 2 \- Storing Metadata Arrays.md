@@ -1,4 +1,4 @@
-##Storing Social Media Data in Relational Databases (Part 2)
+##Storing Social Media Data in Relational Databases 
 
 ###Storing Metadata Arrays
 Twitter data is dynamic in nature, and includes several types of metadata that are in arrays of variable length. For example, tweets can consist of multiple hashtags, urls, user mentions, and photographs. For example the tweet below contains four hashtags: #Boulder, #boulderflood, #cuboulder and #cowx
