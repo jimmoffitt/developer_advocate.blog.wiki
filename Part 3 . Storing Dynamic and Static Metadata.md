@@ -1,4 +1,4 @@
-##Storing Social Media Data in Relational Databases (Part 3)
+##Storing Social Media Data in Relational Databases
 
 ###Storing Dynamic and Static Metadata
 
