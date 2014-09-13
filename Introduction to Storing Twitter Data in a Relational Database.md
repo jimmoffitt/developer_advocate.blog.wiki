@@ -59,12 +59,11 @@ In the end database schemas are driven by the type of questions you want to expl
 * How many unique users posted during the event?
 * What precentage of tweets were geo-tagged during the event?
 * How many real-time photos and video were coming out on Twitter during the event? 
-* How did the local media cover the event?
-* How did the followers of local agencies change during and after the 2013 flood?
+* How did the followers of local public safety agencies change during and after the 2013 flood?
 
 These questions were posed in order to characterize the role Twitter played during the flood and its aftermath. Based on the insights provided, are there any lessons to be learned about roles Twitter can play during such events?
 
-So these types of questions guided the design of the database schema at the heart of my look at the 2013 Boulder flood.
+These types of questions guided the design of the database schema at the heart of my look at the 2013 Boulder flood.
 
 
 *******************************
