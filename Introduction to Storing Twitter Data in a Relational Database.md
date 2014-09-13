@@ -63,7 +63,7 @@ In the end database schemas are driven by the type of questions you want to expl
 
 These questions were posed in order to characterize the role Twitter played during the flood and its aftermath. Based on the insights provided, are there any lessons to be learned about roles Twitter can play during such events?
 
-These types of questions guided the design of the database schema at the heart of my look at the 2013 Boulder flood.
+These types of questions guided the design of the database schema at the heart of our look at the 2013 Boulder flood.
 
 
 *******************************
@@ -71,11 +71,11 @@ These types of questions guided the design of the database schema at the heart o
 
 When you design your database schema you are explicitly saving selected data, and anything not selected is ignored and not available for future use. Given this, it pays to carefully identify what data you need the first time.
 
-When working with Twitter data for some [flood-related blog posts](http://blog.gnip.com/tweeting-in-the-rain/) I was not originally storing follower counts in its own field. Later I wanted to study how follower counts for public agencies increased during and after flood events. Luckily, I had two options to provide that opportunity. 
+When working with Twitter data for some [flood-related blog posts](http://blog.gnip.com/tweeting-in-the-rain/) we were not originally storing follower counts in its own field. Later we wanted to study how follower counts for public agencies increased during and after flood events. Luckily, we had two options to provide that opportunity. 
 
-First, I was working with [Historical PowerTrack](http://support.gnip.com/apis/historical_api/) data and I had saved the time-series data files that that product generates. It is considered a best-practice to store the complete 'raw' data. Complete JSON payloads can be inserted into a NoSQL system, such as MongoDB, or as flat-files. Doing this provides a redundant datastore in case you have database problems. Also, assuming you are not storing every metadata attribute, this provides an 'insurance policy' against discovering that there is metadata needed for analysis that have not been part of your database schema. 
+First, we were working with [Historical PowerTrack](http://support.gnip.com/apis/historical_api/) data and we had saved the time-series data files that that product generates. It is considered a best-practice to store the complete 'raw' data. Complete JSON payloads can be inserted into a NoSQL system, such as MongoDB, or as flat-files. Doing this provides a redundant datastore in case you have database problems. Also, assuming you are not storing every metadata attribute, this provides an 'insurance policy' against discovering that there is metadata needed for analysis that have not been part of your database schema. 
 
-Second, when I designed the database schema for the flood project I decided to store each JSON payload as a separate field in my "activity" table. For this project I knew going in that I was going to have less than 500,000 activities so the overhead from this extra storage seemed worth it. For many common use cases, this type of redundant storage will not scale very well. 
+Second, when we designed the database schema for the flood project we decided to store each JSON payload as a separate field in my "activity" table. For this project we knew going in that we were going to have less than 500,000 activities so the overhead from this extra storage seemed worth it. For many common use cases, this type of redundant storage will not scale very well. 
 
 It should be noted that regardless of the method here, it can be a bit painful to parse and load the "missing" JSON data a second time. It is highly recommended to learn from my mistake and get your schema specified correctly the first time!
 
