@@ -83,6 +83,6 @@ It should be noted that regardless of the method here, it can be a bit painful t
 *************************************
 
 ###Next: 
-* [Storing Metadata Arrays](https://github.com/twitterdev/dev-articles/blob/master/relational_db/db_metadata_arrays.md)
-* [Storing Dynamic and Static Metadata](https://github.com/twitterdev/dev-articles/blob/master/relational_db/db_static_data.md)
-* [Some Example Schemas](https://github.com/twitterdev/dev-articles/blob/master/relational_db/db_example_schemas.md)
+* [Storing Metadata Arrays]
+* [Storing Dynamic and Static Metadata]
+* [Some Example Schemas]
