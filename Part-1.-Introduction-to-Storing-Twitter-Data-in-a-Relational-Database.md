@@ -16,7 +16,7 @@ In this article we'll explore these fundamental decisions, discuss options when 
 #####[New to relational database schema design](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=relational%20database%20schema%20design)? 
 
 At the highest level: 
-* Database schemas consist of tables that are made up of one of more rows.  
+* Database schemas consist of tables that are made up of one or more rows.  
 * Table rows are made up of one or more fields.
 * Field names and types describe the table schema.
 * Database schemas also involve details such as primary keys, foreign keys, and indexes. 
