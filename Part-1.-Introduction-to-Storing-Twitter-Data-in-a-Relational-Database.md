@@ -1,6 +1,6 @@
-##Storing Social Media Data in Relational Databases
+## Storing Social Media Data in Relational Databases
 
-###Introduction
+### Introduction
 
 There are many ways to store social media data, such as flat-files, NoSQL-type datastores, and relational databases. This article focuses on storing Twitter data in relational databases. There are several key questions to ponder as you design your database schema:
 
@@ -12,8 +12,8 @@ There are many ways to store social media data, such as flat-files, NoSQL-type d
  
 In this article we'll explore these fundamental decisions, discuss options when designing your database schema, and provide some example schemas for getting started.
 
-###Getting started 
-#####[New to relational database schema design](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=relational%20database%20schema%20design)? 
+### Getting started 
+##### [New to relational database schema design](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=relational%20database%20schema%20design)? 
 
 At the highest level: 
 * Database schemas consist of tables that are made up of one or more rows.  
@@ -32,7 +32,7 @@ The following discussion will focus mainly on suggested options for specifying t
 The examples below are based on storing Twitter data in a database. If you are working with data from another social network, these examples will still illustrate the type of design considerations and potential techniques for storing your data. If you are storing data from multiple sources it is likely that there are some fundatmental metadata common to all such as posted time, activity IDs and author IDs. Other important details will be source-specific, such as the type of activity (post or 'like') and the length of the activity "body" (short tweet or long blog post). While it is certainly possible to store a mix of sources in a single table, there are many advantages to storing sources in their own unique tables. 
 
 
-###What activity metadata do you need to store?
+### What activity metadata do you need to store?
 
 When storing activity data (in this case tweets) in a database, you are essentially passing the data through a transform where you cherry-pick the data you care about. Inserting social media data into a database provides an opportunity to filter the incoming data, explicitly storing the data you want to keep, and ignoring the data you do not want. 
 
@@ -48,7 +48,7 @@ Given your particular use-case you may only need a subset of this supporting met
 To filter out such data means simply that you do not have a field in your database to store it, and when parsing the tweet payload you simply ignore the attribute.
 
 
-###An Example Use-Case
+### An Example Use-Case
 
 In the end database schemas are driven by the type of questions you want to explore with social data. Given my background and interest in flood-warning systems I wanted to explore the role Twitter data played in the 2013 Boulder Flood -- an historic rain and flood event that occurred September 12-15 and had lasting affects across the Boulder region.  The questions I wanted to explore were:
 
@@ -81,7 +81,7 @@ It should be noted that regardless of the method here, it can be a bit painful t
 
 *************************************
 
-###Next: 
+### Next: 
 * [Storing Metadata Arrays]
 * [Storing Dynamic and Static Metadata]
 * [Some Example Schemas]
